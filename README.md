@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Bhavya Srivastava 👋
 
-<!--
-**bavizo/bavizo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year **B.Tech. CSE (AI & ML)** student at **K.R. Mangalam University (KRMU)**, exploring Linux system administration, Bash automation, Python, and web development.
 
-Here are some ideas to get you started:
+## 🛠 Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Tools & Technologies |
+| --- | --- |
+| **Operating Systems & CLI** | Linux, Bash Shell Scripting, System Monitoring |
+| **Programming** | Python, HTML5, CSS3 |
+| **Version Control & APIs** | Git, GitHub, REST APIs, `curl`, `jq` |
+| **Developer Tools** | VS Code, GitHub Pages |
+
+## 🚀 Featured Projects
+
+- **[DeveloperPortfolio](https://github.com/bavizo/DeveloperPortfolio)** — Semester capstone repository featuring Linux system documentation, Bash automation scripts, REST API inspection, and a live GitHub Pages portfolio.
+- **[Live Portfolio Website](https://bavizo.github.io/DeveloperPortfolio)** — Deployed personal developer portfolio built with HTML & CSS.
